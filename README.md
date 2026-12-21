@@ -12,3 +12,8 @@
 2. [Как принять результат](docs/acceptance.md)
 3. [Условия показа, доступ и диагностика](docs/demo.md)
 4. [Модель решения ОМ2](materials/OM2.docx) · [Исходники диаграмм ОМ2](https://drive.google.com/drive/folders/16I6jfrUhlaqyp2mBwTM1IzdFa3XmbPoA)
+
+## ОМ4 · Приёмка прототипа
+
+- [Чек-лист и три решения](docs/acceptance-review.md)
+- [Бриф для нового продакта](docs/brief.md)
